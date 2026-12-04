@@ -7,10 +7,10 @@ Projet Java — Maven multi-module, ORM (JPA/Hibernate), serveur web, Gson.
 | Rôle | Membre | Branche |
 |------|--------|---------|
 | Chef de projet | @Badralx | `main` (validation) |
-| Développeur 1 | _à compléter_ | `dev-membre1` |
-| Développeur 2 | _à compléter_ | `dev-membre2` |
-| Développeur 3 | _à compléter_ | `dev-membre3` |
-| Développeur 4 | _à compléter_ | `dev-membre4` |
+| Développeur 1 | _à compléter_ | `Marwan` |
+| Développeur 2 | _à compléter_ | `Walid` |
+| Développeur 3 | _à compléter_ | `Othmane` |
+| Développeur 4 | _à compléter_ | `Mehdi` |
 
 ## Conception
 
