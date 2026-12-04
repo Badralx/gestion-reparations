@@ -14,8 +14,22 @@ Projet Java — Maven multi-module, ORM (JPA/Hibernate), serveur web, Gson.
 
 ## Conception
 
-- [Diagramme de cas d'utilisation](docs/diagrammes/cas-utilisation.png)
-- [Diagramme de classes](docs/diagrammes/diagramme-classes.png)
+| # | Diagramme |
+|---|-----------|
+| 01 | [Cas d'utilisation](docs/diagrammes/01-cas-utilisation.png) |
+| 02 | [Activité — Création d'une réparation](docs/diagrammes/02-activite-creation-reparation.png) |
+| 03 | [Activité — Enregistrement d'un paiement](docs/diagrammes/03-activite-paiement.png) |
+| 04 | [Activité — Gestion de la caisse](docs/diagrammes/04-activite-caisse.png) |
+| 05 | [Activité — Prêts et remboursements](docs/diagrammes/05-activite-prets.png) |
+| 06 | [Séquence — Connexion](docs/diagrammes/06-sequence-connexion.png) |
+| 07 | [Séquence — Création d'une réparation](docs/diagrammes/07-sequence-creation-reparation.png) |
+| 08 | [Séquence — Suivi par le client](docs/diagrammes/08-sequence-suivi-client.png) |
+| 09 | [Séquence — Enregistrement d'un paiement](docs/diagrammes/09-sequence-paiement.png) |
+| 10 | [Séquence — Prêt et remboursement](docs/diagrammes/10-sequence-pret-remboursement.png) |
+| 11 | [Diagramme de classes](docs/diagrammes/11-diagramme-classes.png) |
+| 12 | [États — Appareil](docs/diagrammes/12-etats-appareil.png) |
+| 13 | [États — Réparation](docs/diagrammes/13-etats-reparation.png) |
+| 14 | [Activité — Suivi et mise à jour des états](docs/diagrammes/14-activite-suivi-etats.png) |
 
 ## Règles de travail
 
