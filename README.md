@@ -31,6 +31,15 @@ Projet Java — Maven multi-module, ORM (JPA/Hibernate), serveur web, Gson.
 | 13 | [États — Réparation](docs/diagrammes/13-etats-reparation.png) |
 | 14 | [Activité — Suivi et mise à jour des états](docs/diagrammes/14-activite-suivi-etats.png) |
 
+## Environnement de développement (Docker)
+
+Java 17, Maven, MySQL et l'affichage Swing dans un seul environnement : voir [docs/DOCKER.md](docs/DOCKER.md).
+
+```bash
+docker compose up -d --build
+docker compose exec dev bash
+```
+
 ## Règles de travail
 
 Personne ne pousse directement sur `main`. Voir [CONTRIBUTING.md](CONTRIBUTING.md).

@@ -1,0 +1,4 @@
+# Les scripts shell doivent garder des fins de ligne Linux (LF),
+# sinon ils plantent dans Docker quand on clone sous Windows.
+*.sh text eol=lf
+Dockerfile text eol=lf

@@ -1,0 +1,21 @@
+{
+  "name": "Gestion Réparations (Java 17 + Maven + MySQL + Swing)",
+  "dockerComposeFile": ["../docker-compose.yml"],
+  "service": "dev",
+  "workspaceFolder": "/workspace",
+  "shutdownAction": "stopCompose",
+  "forwardPorts": [8080, 6080, 8081],
+  "portsAttributes": {
+    "6080": { "label": "Fenêtres Swing (noVNC)" },
+    "8080": { "label": "Serveur web" },
+    "8081": { "label": "Adminer (base de données)" }
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack",
+        "redhat.vscode-xml"
+      ]
+    }
+  }
+}
