@@ -31,6 +31,10 @@ Projet Java — Maven multi-module, ORM (JPA/Hibernate), serveur web, Gson.
 | 13 | [États — Réparation](docs/diagrammes/13-etats-reparation.png) |
 | 14 | [Activité — Suivi et mise à jour des états](docs/diagrammes/14-activite-suivi-etats.png) |
 
+## Architecture
+
+Projet Maven multi-module (`common`, `model`, `dao`, `service`, `server`, `client-swing`) : voir [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) pour la structure, les exemples à copier et la répartition du travail.
+
 ## Environnement de développement (Docker)
 
 Java 17, Maven, MySQL et l'affichage Swing dans un seul environnement : voir [docs/DOCKER.md](docs/DOCKER.md).
